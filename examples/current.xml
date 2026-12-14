@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="pytest" tests="7" failures="2" errors="1" skipped="1">
+    <testcase classname="tests.test_cache" name="test_concurrent_writes">
+      <error message="Timeout during setup"/>
+    </testcase>
+    <testcase classname="tests.test_cache" name="test_reads_cached_value">
+      <failure message="Stale value returned"/>
+    </testcase>
+    <testcase classname="tests.test_cache" name="test_expired_key"/>
+    <testcase classname="tests.test_cache" name="test_eviction_order">
+      <failure message="Unexpected eviction order"/>
+    </testcase>
+    <testcase classname="tests.test_cache" name="test_invalid_ttl">
+      <skipped/>
+    </testcase>
+    <testcase classname="tests.test_cache" name="test_external_cache"/>
+    <testcase classname="tests.test_cache" name="test_empty_cache"/>
+  </testsuite>
+</testsuites>

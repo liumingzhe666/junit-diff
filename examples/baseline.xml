@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="pytest" tests="6" failures="2" skipped="1">
+    <testcase classname="tests.test_cache" name="test_reads_cached_value"/>
+    <testcase classname="tests.test_cache" name="test_expired_key">
+      <failure message="Expected key to expire"/>
+    </testcase>
+    <testcase classname="tests.test_cache" name="test_eviction_order">
+      <failure message="Unexpected eviction order"/>
+    </testcase>
+    <testcase classname="tests.test_cache" name="test_invalid_ttl"/>
+    <testcase classname="tests.test_cache" name="test_clear_all"/>
+    <testcase classname="tests.test_cache" name="test_external_cache">
+      <skipped/>
+    </testcase>
+  </testsuite>
+</testsuites>
